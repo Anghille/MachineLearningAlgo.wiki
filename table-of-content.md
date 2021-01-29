@@ -1,3 +1,0 @@
-# MachineLearningAlgo
-
-## Documentation
